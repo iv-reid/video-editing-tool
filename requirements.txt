@@ -1,0 +1,30 @@
+# Family Face Swap - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Deep learning (install separately based on CUDA version)
+# For CUDA 11.8: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# For CPU: pip install torch torchvision torchaudio
+# torch>=2.0.0
+# torchvision>=0.15.0
+# torchaudio>=2.0.0
+
+# Computer vision and image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Utilities
+numpy>=1.24.0
+PyYAML>=6.0
+tqdm>=4.65.0
+
+# Development tools (optional)
+pytest>=7.4.0
+black>=23.0.0
+ruff>=0.1.0
+
+# Note: SimSwap and ROOP have additional specific requirements
+# These will be installed during setup.sh or setup.ps1 execution

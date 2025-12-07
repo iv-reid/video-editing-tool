@@ -1,0 +1,106 @@
+# Family Face Swap - Git Ignore
+
+# Environment
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Conda environments
+.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Output and temporary files
+output/
+source_videos/
+faces/
+data/outputs/
+data/source_videos/*
+data/faces/*
+!data/source_videos/.gitkeep
+!data/faces/.gitkeep
+tmp/
+temp/
+*.tmp
+
+# Model weights and checkpoints
+SimSwap/weights/*
+!SimSwap/weights/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+# Image files (except examples)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+!docs/*.png
+!docs/*.jpg
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Cloned repositories (managed by setup scripts)
+SimSwap/
+roop/

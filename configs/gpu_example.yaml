@@ -1,0 +1,69 @@
+# Example GPU configuration for a specific machine
+# Copy and customize for your environment
+
+# Machine identification
+machine:
+  name: "workstation-01"
+  description: "Primary GPU workstation"
+
+# GPU settings
+gpu:
+  cuda_visible_devices: "0"
+  # For multi-GPU: "0,1"
+  torch_cuda_device: 0
+  vram_gb: 16
+
+# Engine preferences
+engine:
+  default: "simswap"
+  simswap:
+    model_size: 512
+    use_mask: false
+    crop_size: null
+  roop:
+    # ROOP is GUI-based, no additional config needed
+    enabled: true
+
+# Paths (override .env defaults)
+paths:
+  simswap_dir: "SimSwap"
+  simswap_weights_dir: "SimSwap/weights"
+  roop_dir: "roop"
+  data_dir: "data"
+  output_dir: "data/outputs"
+  temp_dir: "tmp"
+  log_dir: "logs"
+
+# Pipeline settings
+pipeline:
+  enable_checkpoints: true
+  cleanup_temp: true
+  log_level: "INFO"
+
+# Performance tuning
+performance:
+  # Chunk size for long videos (seconds)
+  chunk_duration: 20
+  # Number of parallel workers (if batch processing supports it)
+  max_workers: 1
+  # Memory optimization
+  use_fp16: false  # Enable for lower VRAM usage (may reduce quality)
+
+# Post-processing
+postprocess:
+  # Optional enhancement tools
+  enable_gfpgan: false
+  enable_codeformer: false
+  enable_rife: false
+
+# Quality presets
+presets:
+  quick:
+    model_size: 256
+    use_mask: false
+  balanced:
+    model_size: 512
+    use_mask: true
+  high_quality:
+    model_size: 1024
+    use_mask: true
